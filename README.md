@@ -20,10 +20,14 @@ export ROMAN_TABLE_PATH=./your_table.txt
 
 
 ## 実行
-Original String: こんにちは # ← 入力
 
+```powershell
+python main.py
+```
+
+Original String: こんにちは # ←　「こんにちは」と入力\\
 ✅ kl nt ha  (keystrokes: 6)
 
 
-Original String: exit  # ← 終了
+Original String: exit  # ← 「exit」で終了
 
