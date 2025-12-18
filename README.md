@@ -21,6 +21,7 @@ export ROMAN_TABLE_PATH=./your_table.txt
 
 ## 実行
 Original String: こんにちは # ← 入力
+
 ✅ kl nt ha  (keystrokes: 6)
 
 
