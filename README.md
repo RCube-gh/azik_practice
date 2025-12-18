@@ -25,7 +25,7 @@ export ROMAN_TABLE_PATH=./your_table.txt
 python main.py
 ```
 
-Original String: こんにちは # ←　「こんにちは」と入力\\
+Original String: こんにちは # ←　「こんにちは」と入力  
 ✅ kl nt ha  (keystrokes: 6)
 
 
